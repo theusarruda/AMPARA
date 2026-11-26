@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="AMPARA: informação e apoio a crianças e adolescentes em João Pessoa, Paraíba."
+    />
+    <title>Início | AMPARA</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Open+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <div class="faixa py-2" role="region" aria-label="Canais de ajuda e acessibilidade">
+      <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
+        <span
+          ><i class="bi bi-telephone-fill" aria-hidden="true"></i> Perigo agora? Ligue
+          <a href="tel:190">190</a>. Denuncie: <a href="tel:100">Disque 100</a> (gratuito)</span
+        >
+        <span class="d-flex gap-2"
+          ><button class="btn-a11y" id="fonte-menos" aria-label="Diminuir fonte">A-</button
+          ><button class="btn-a11y" id="fonte-mais" aria-label="Aumentar fonte">A+</button
+          ><button class="btn-a11y" id="btn-contraste" aria-label="Alternar alto contraste">
+            <i class="bi bi-circle-half" aria-hidden="true"></i></button
+          ><button class="btn-a11y" id="btn-tema" aria-label="Alternar tema"></button
+        ></span>
+      </div>
+    </div>
+    <header>
+      <nav class="navbar navbar-expand-lg" aria-label="Menu principal">
+        <div class="container">
+          <a class="navbar-brand" href="index.html"
+            ><i class="bi bi-house-heart-fill" aria-hidden="true"></i> AMPARA</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Abrir menu"
+          >
+            <i class="bi bi-list fs-2" aria-hidden="true"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto gap-lg-1">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html" aria-current="page">Início</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/direitos.html">Seus direitos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/violencias.html">Tipos de violência</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/rede-protecao.html">Rede de proteção</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="pages/quiz.html">Quiz</a></li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/adultos.html">Para adultos</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="pages/contato.html">Contato</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main id="conteudo">
+      <section class="hero">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+              <h1>Você não está sozinho(a). Aqui você encontra ajuda.</h1>
+              <p class="lead">
+                O AMPARA reúne seus direitos e os serviços de proteção de João Pessoa em um só
+                lugar. Em linguagem simples.
+              </p>
+              <a class="btn btn-ajuda btn-lg" href="tel:100"
+                ><i class="bi bi-telephone-fill" aria-hidden="true"></i> Ligar para o Disque 100</a
+              >
+            </div>
+            <div class="col-lg-5 text-center">
+              <svg
+                viewBox="0 0 220 200"
+                role="img"
+                aria-label="Ilustração de uma casa com um coração, símbolo de abrigo"
+                width="260"
+              >
+                <path d="M20 100 110 20l90 80v90H20z" fill="#FFD66B" />
+                <path
+                  d="M10 105 110 15l100 90"
+                  fill="none"
+                  stroke="#0E7C86"
+                  stroke-width="12"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M110 165c-40-28-45-50-30-64 12-10 26-6 30 6 4-12 18-16 30-6 15 14 10 36-30 64z"
+                  fill="#C8372D"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <h2 class="mb-4">Por onde você quer começar?</h2>
+          <div class="row g-4">
+            <div class="col-md-6">
+              <a class="caminho" href="pages/direitos.html"
+                ><i class="bi bi-emoji-smile" aria-hidden="true"></i>
+                <h2>Sou criança ou adolescente</h2>
+                <p class="mb-0">
+                  Descubra seus direitos, entenda o que não é normal e saiba com quem falar.
+                </p></a
+              >
+            </div>
+            <div class="col-md-6">
+              <a class="caminho" href="pages/adultos.html"
+                ><i class="bi bi-people" aria-hidden="true"></i>
+                <h2>Sou adulto e quero ajudar</h2>
+                <p class="mb-0">Veja sinais de alerta, como acolher e como denunciar.</p></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <h2 class="mb-4">O que você encontra aqui</h2>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 cards">
+            <div class="col entrada" style="animation-delay: 0ms">
+              <article class="card p-4">
+                <i class="bi bi-book ic" aria-hidden="true"></i>
+                <h3 class="h5 mt-2">Seus direitos</h3>
+                <p class="mb-0">O que o ECA garante a toda criança e adolescente.</p>
+              </article>
+            </div>
+            <div class="col entrada" style="animation-delay: 60ms">
+              <article class="card p-4">
+                <i class="bi bi-shield-check ic" aria-hidden="true"></i>
+                <h3 class="h5 mt-2">Tipos de violência</h3>
+                <p class="mb-0">Explicado com cuidado, sem imagens fortes.</p>
+              </article>
+            </div>
+            <div class="col entrada" style="animation-delay: 120ms">
+              <article class="card p-4">
+                <i class="bi bi-geo-alt ic" aria-hidden="true"></i>
+                <h3 class="h5 mt-2">Rede de proteção</h3>
+                <p class="mb-0">Serviços de João Pessoa com filtro por tipo e público.</p>
+              </article>
+            </div>
+            <div class="col entrada" style="animation-delay: 180ms">
+              <article class="card p-4">
+                <i class="bi bi-patch-question ic" aria-hidden="true"></i>
+                <h3 class="h5 mt-2">Quiz</h3>
+                <p class="mb-0">Teste o que você sabe sobre seus direitos.</p>
+              </article>
+            </div>
+            <div class="col entrada" style="animation-delay: 240ms">
+              <article class="card p-4">
+                <i class="bi bi-person-heart ic" aria-hidden="true"></i>
+                <h3 class="h5 mt-2">Para adultos</h3>
+                <p class="mb-0">Como perceber, acolher e denunciar.</p>
+              </article>
+            </div>
+            <div class="col entrada" style="animation-delay: 300ms">
+              <article class="card p-4">
+                <i class="bi bi-chat-dots ic" aria-hidden="true"></i>
+                <h3 class="h5 mt-2">Contato</h3>
+                <p class="mb-0">Dúvidas e sugestões sobre o site.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="passos-sec">
+        <div class="container">
+          <h2>Como pedir ajuda</h2>
+          <ol class="passos">
+            <li>
+              <h3>Conte para alguém de confiança</h3>
+              <p>
+                Pode ser um familiar, professor ou vizinho. Se o primeiro adulto não ajudar, procure
+                outro.
+              </p>
+            </li>
+            <li>
+              <h3>Ligue para o Disque 100</h3>
+              <p>A ligação é gratuita e pode ser anônima. Qualquer pessoa pode denunciar.</p>
+            </li>
+            <li>
+              <h3>Em perigo agora? Ligue 190</h3>
+              <p>O 190 é para emergências. Se puder, vá para um lugar seguro.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h2 class="h5">AMPARA</h2>
+            <p>
+              Rede de informação e apoio a crianças e adolescentes em João Pessoa, Paraíba. Projeto
+              integrador acadêmico, sem fins lucrativos.
+            </p>
+          </div>
+          <div class="col-md-6">
+            <h2 class="h5">Fontes</h2>
+            <ul>
+              <li>
+                <a
+                  href="https://www.planalto.gov.br/ccivil_03/leis/l8069.htm"
+                  target="_blank"
+                  rel="noopener"
+                  >ECA, Lei 8.069/1990 (Planalto)</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.gov.br/mdh/pt-br/ouvidoria/disque-100"
+                  target="_blank"
+                  rel="noopener"
+                  >Disque 100 (gov.br/mdh)</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="small mb-0 mt-3">
+          Este site não é canal de denúncia. Em risco imediato, ligue 190.
+        </p>
+      </div>
+    </footer>
+    <button
+      class="btn flutuante"
+      id="saida"
+      aria-label="Saída rápida: sair deste site agora. Atalho: tecla Esc duas vezes"
+    >
+      <i class="bi bi-box-arrow-right" aria-hidden="true"></i> Saída rápida
+    </button>
+    <button class="btn flutuante" id="topo" aria-label="Voltar ao topo">
+      <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    </button>
+    <div vw class="enabled">
+      <div vw-access-button class="active"></div>
+      <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+      new window.VLibras.Widget("https://vlibras.gov.br/app");
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

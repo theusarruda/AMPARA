@@ -1,0 +1,536 @@
+/* AMPARA - estilos. Variáveis de tema no :root */
+:root {
+  --p: #0e7c86;
+  --p-d: #0a5c64;
+  --p-l: #d9f1f3;
+  --y: #ffd66b;
+  --l: #ede7fb;
+  --coral: #c8372d;
+  --bg: #f6fbfb;
+  --card: #fff;
+  --tx: #1f2d3a;
+  --mut: #4a5b6a;
+  --bd: #d5e3e5;
+  --r: 22px;
+  --r-s: 12px;
+  --fs: 1;
+  --sombra: 0 10px 30px rgba(14, 124, 134, 0.12);
+}
+[data-theme="dark"] {
+  --p: #4fc3cc;
+  --p-d: #7fdde4;
+  --p-l: #1d3a44;
+  --bg: #16212b;
+  --card: #1f2e3b;
+  --tx: #e8f0f4;
+  --mut: #b4c5d0;
+  --bd: #33495a;
+  --l: #2b2a45;
+  --sombra: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+[data-contrast="high"] {
+  --p: #00505a;
+  --p-d: #00505a;
+  --p-l: #fff;
+  --bg: #fff;
+  --card: #fff;
+  --tx: #000;
+  --mut: #000;
+  --bd: #000;
+  --coral: #9b0000;
+  --l: #fff;
+}
+[data-theme="dark"][data-contrast="high"] {
+  --p: #7ff0f8;
+  --p-d: #7ff0f8;
+  --p-l: #000;
+  --bg: #000;
+  --card: #000;
+  --tx: #fff;
+  --mut: #fff;
+  --bd: #fff;
+  --coral: #ff8a80;
+  --l: #000;
+}
+
+html {
+  font-size: calc(100% * var(--fs));
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Open Sans", sans-serif;
+  background: var(--bg);
+  color: var(--tx);
+  line-height: 1.75;
+  padding-bottom: 5rem;
+}
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  line-height: 1.15;
+}
+h1 {
+  font-size: clamp(2.2rem, 5.5vw, 3.8rem);
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+}
+p,
+li {
+  max-width: 68ch;
+}
+a {
+  color: var(--p-d);
+}
+:focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--y);
+  color: #000;
+  padding: 0.6rem 1rem;
+  z-index: 3000;
+}
+.skip:focus {
+  left: 0;
+}
+
+/* Faixa de ajuda */
+.faixa {
+  background: var(--coral);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  position: sticky;
+  top: 0;
+  z-index: 1040;
+}
+.faixa a {
+  color: inherit;
+}
+[data-theme="dark"] .faixa {
+  color: #000;
+}
+.faixa .btn-a11y {
+  background: transparent;
+  color: inherit;
+  border: 1.5px solid currentColor;
+  border-radius: 999px;
+  padding: 0.1rem 0.7rem;
+  font-weight: 700;
+}
+.faixa .btn-a11y:hover {
+  background: #fff;
+  color: var(--coral);
+}
+
+/* Navbar */
+.navbar {
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--bd);
+}
+.navbar-brand {
+  color: var(--p-d) !important;
+  font-size: 1.7rem;
+}
+.navbar .nav-link {
+  color: var(--tx);
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  transition: background 0.2s;
+}
+.navbar .nav-link:hover {
+  background: var(--p-l);
+}
+.navbar .nav-link.active {
+  background: var(--p);
+  color: #fff;
+}
+[data-theme="dark"] .navbar .nav-link.active {
+  color: #0a1a20;
+}
+.navbar-toggler {
+  border: 2px solid var(--p);
+  color: var(--tx);
+  border-radius: var(--r-s);
+}
+
+/* Botões */
+.btn {
+  transition:
+    transform 0.2s,
+    background 0.2s,
+    box-shadow 0.2s;
+}
+.btn-ampara,
+.btn-ajuda {
+  border-radius: 999px;
+  font-weight: 700;
+  padding: 0.7rem 1.6rem;
+}
+.btn-ampara {
+  background: var(--p);
+  color: #fff;
+  border: 2px solid var(--p);
+}
+[data-theme="dark"] .btn-ampara {
+  color: #0a1a20;
+}
+.btn-ampara:hover {
+  background: var(--p-d);
+  border-color: var(--p-d);
+  color: #fff;
+  transform: translateY(-2px);
+}
+.btn-ajuda {
+  background: var(--coral);
+  color: #fff;
+  border: 2px solid var(--coral);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.15);
+}
+.btn-ajuda:hover {
+  background: #fff;
+  color: var(--coral);
+  transform: translateY(-2px);
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(3rem, 8vw, 6rem) 0 clamp(3rem, 6vw, 4.5rem);
+  background: linear-gradient(160deg, var(--p-l), var(--bg) 70%);
+}
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  z-index: 0;
+}
+.hero::before {
+  width: 26rem;
+  height: 26rem;
+  right: -8rem;
+  top: -9rem;
+  background: var(--y);
+  opacity: 0.35;
+}
+.hero::after {
+  width: 16rem;
+  height: 16rem;
+  left: -6rem;
+  bottom: -8rem;
+  background: var(--l);
+  opacity: 0.9;
+}
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+.hero .lead {
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  color: var(--mut);
+  margin: 1.2rem 0 1.8rem;
+}
+
+/* Seções */
+section {
+  padding: clamp(2.5rem, 6vw, 4rem) 0;
+}
+section h2 {
+  margin-bottom: 1.5rem;
+}
+section h2::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--y);
+  margin-top: 0.6rem;
+}
+
+/* Caminhos da home */
+.caminho {
+  display: block;
+  height: 100%;
+  padding: 2rem;
+  text-decoration: none;
+  color: var(--tx);
+  background: var(--card);
+  border: 3px solid var(--p);
+  border-radius: 36px 36px 36px 8px;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.col-md-6:nth-child(2) .caminho {
+  border-color: #c9a21a;
+  border-radius: 36px 36px 8px 36px;
+}
+.caminho:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 12px 0 var(--l),
+    var(--sombra);
+}
+.caminho i {
+  font-size: 2.6rem;
+  color: var(--p-d);
+}
+.caminho h2 {
+  font-size: 1.7rem;
+  margin: 0.6rem 0;
+}
+.caminho h2::after {
+  display: none;
+}
+
+/* Cards */
+.card {
+  height: 100%;
+  background: var(--card);
+  color: var(--tx);
+  border: 1px solid var(--bd);
+  border-radius: var(--r);
+  box-shadow: var(--sombra);
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card i.ic {
+  display: grid;
+  place-items: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  font-size: 1.6rem;
+  border-radius: 16px;
+  background: var(--p-l);
+  color: var(--p-d);
+}
+.cards .col:nth-child(3n + 2) .card i.ic {
+  background: #fff3cc;
+  color: #7a5b00;
+}
+.cards .col:nth-child(3n) .card i.ic {
+  background: var(--l);
+  color: #5b45a8;
+}
+[data-theme="dark"] .cards .col:nth-child(3n + 2) .card i.ic {
+  background: #3b3320;
+  color: var(--y);
+}
+[data-theme="dark"] .cards .col:nth-child(3n) .card i.ic {
+  color: #c3b4f5;
+}
+.badge-tipo {
+  background: var(--p-l);
+  color: var(--p-d);
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+}
+
+.entrada {
+  animation: ent 0.6s ease both;
+}
+@keyframes ent {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Passos (como pedir ajuda) */
+.passos-sec {
+  background: var(--p-l);
+}
+.passos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1.5rem;
+  counter-reset: passo;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.passos li {
+  counter-increment: passo;
+  position: relative;
+  background: var(--card);
+  border-radius: var(--r);
+  padding: 3.2rem 1.6rem 1.6rem;
+  box-shadow: var(--sombra);
+}
+.passos li::before {
+  content: counter(passo);
+  position: absolute;
+  top: -1.2rem;
+  left: 1.4rem;
+  width: 2.8rem;
+  height: 2.8rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--coral);
+  color: #fff;
+  font:
+    800 1.3rem "Nunito",
+    sans-serif;
+  border: 3px solid var(--card);
+}
+.passos h3 {
+  font-size: 1.2rem;
+}
+
+.aviso {
+  background: var(--y);
+  color: #2b2200;
+  border-radius: var(--r);
+  padding: 1.1rem 1.4rem;
+  font-weight: 600;
+}
+.aviso a {
+  color: #2b2200;
+}
+
+/* Formulário e quiz */
+.form-control,
+.form-select {
+  border-radius: var(--r-s);
+  border: 2px solid var(--bd);
+  background-color: var(--card);
+  color: var(--tx);
+  padding: 0.7rem 1rem;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--p);
+  box-shadow: 0 0 0 0.25rem var(--p-l);
+  background-color: var(--card);
+  color: var(--tx);
+}
+.opcao {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 0.5rem 0;
+  padding: 0.9rem 1.1rem;
+  border: 2px solid var(--bd);
+  border-radius: var(--r-s);
+  background: var(--card);
+  color: var(--tx);
+  transition:
+    border-color 0.2s,
+    transform 0.2s;
+}
+.opcao:hover:not(:disabled) {
+  border-color: var(--p);
+  transform: translateX(4px);
+}
+.opcao.certa {
+  border-color: #1b7f3b;
+  background: rgba(27, 127, 59, 0.18);
+}
+.opcao.errada {
+  border-color: var(--coral);
+  background: rgba(200, 55, 45, 0.18);
+}
+
+.accordion {
+  --bs-accordion-bg: var(--card);
+  --bs-accordion-color: var(--tx);
+  --bs-accordion-border-color: var(--bd);
+  --bs-accordion-active-bg: var(--p-l);
+  --bs-accordion-active-color: var(--tx);
+  --bs-accordion-border-radius: var(--r);
+}
+[data-theme="dark"] .accordion-button::after {
+  filter: invert(1);
+}
+
+/* Rodapé */
+footer {
+  margin-top: 3rem;
+  padding: 3rem 0 1.2rem;
+  background: #0a5c64;
+  color: #fff;
+  border-radius: 48px 48px 0 0;
+}
+[data-theme="dark"] footer,
+[data-contrast="high"] footer {
+  background: #0d161d;
+}
+footer a {
+  color: #fff;
+}
+
+/* Botões flutuantes */
+.flutuante {
+  position: fixed;
+  z-index: 1050;
+  border-radius: 999px;
+  font-weight: 800;
+  border: 2px solid #fff;
+  box-shadow: var(--sombra);
+}
+#saida {
+  left: 1rem;
+  bottom: 1rem;
+  background: #000;
+  color: #fff;
+  padding: 0.7rem 1.2rem;
+}
+#topo {
+  right: 1rem;
+  bottom: 1rem;
+  background: var(--p);
+  color: #fff;
+  width: 3rem;
+  height: 3rem;
+  display: none;
+}
+#topo.on {
+  display: block;
+}
+img,
+svg {
+  max-width: 100%;
+}
+
+@media (max-width: 575.98px) {
+  footer {
+    border-radius: 28px 28px 0 0;
+  }
+  .caminho {
+    padding: 1.4rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
