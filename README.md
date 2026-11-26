@@ -16,7 +16,7 @@ Preencher telefone, endereço e horário de cada serviço local em `pages/rede-p
 
 ## Integrantes e funções
 
-(preencher)
+Gabriela Falcão, Letícia Xaxá, Matheus Arruda, Thayná Simoes. 
 
 ## Site publicado
 
